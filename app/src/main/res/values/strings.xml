@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Contraption Lab</string>
+    <string name="play">▶ Lancer</string>
+    <string name="pause">⏸ Pause</string>
+    <string name="reset">↺ Réinitialiser</string>
+    <string name="rotate">⟳ Pivoter</string>
+    <string name="delete">🗑 Retirer</string>
+    <string name="prev">◀</string>
+    <string name="next">▶</string>
+    <string name="solved">Résolu ! 🎉</string>
+</resources>

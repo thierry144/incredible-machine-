@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1B2A4A</color>
+    <color name="toolbar">#16213E</color>
+    <color name="toolbar_dark">#0F1626</color>
+    <color name="accent">#F2A65A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dim">#B8C1D9</color>
+</resources>
